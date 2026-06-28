@@ -1,0 +1,133 @@
+:root {
+  --bg-main: #040445;
+  --text-main: #F5FFFA;
+  --bg-navbar: #111827;
+  --bg-card-dark: #040445;
+  --bg-card-light: #ffffff;
+  --footer-bg: #111827;
+  --footer-text: white;
+  --nav-text: white;
+}
+
+body{
+ background-color: var(--bg-main);
+ color: var(--text-main);
+}
+
+body.light-mode {
+  --bg-main: #f3f4f6;
+  --text-main: #111827;
+  --bg-navbar: #dbeafe;
+  --bg-card-dark: #ffffff;
+  --bg-card-light: #ffffff;
+  --footer-bg: #dbeafe;
+  --footer-text: #111827;
+  --nav-text: #111827;
+}
+body.light-mode .btn-outline-light {
+  color: #111827;
+  border-color: #111827;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+ background: var(--bg-navbar);
+}
+
+.navbar-brand,
+.nav-link {
+ color: var(--nav-text);
+}
+.navbar-brand{
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: 700;
+}
+.nav-link{
+   transition: 0.3s ease;
+}
+
+#inicio,
+#sobremi,
+#habilidades,
+#proyectos,
+#contacto {
+  scroll-margin-top: 80px;
+}
+
+.card-sobremi, .card-habilidades, .card-contacto, .card-proyectos {
+  background-color: var(--bg-card-dark);
+  color: var(--text-main);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+  max-width: 1000px;
+  align-items: center;
+}
+
+
+.card-p1,
+.card-p2 {
+  background-color: var(--bg-card-light);
+  color: black;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 800px;
+  max-height: 800px;
+}
+
+.project-card {
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.project-img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 20px;
+  background: white;
+}
+
+.project-tech i {
+  font-size: 2rem;
+}
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.skill-icon {
+    font-size: 3rem;
+}
+
+.form-control{
+  max-width: 700px;
+  margin: auto;
+}
+.btn {
+  padding: 12px 32px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(59,130,246,.4);
+}
+
+footer{
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  border-top: 1px solid rgba(59,130,246,.3);
+  padding: 20px 0;
+  margin-top: 40px;
+
+}
