@@ -3,30 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio Personal</title>
-
+    <title>Mi Portafolio Personal</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
-
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
-
     <link rel="stylesheet" href="style.css" />
-
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
     />
   </head>
   <body>
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container-fluid" id="portafolio">
-        <a class="navbar-brand" href="#inicio">LB {}</a>
+        <a class="navbar-brand" href="#">LB {}</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -68,11 +70,12 @@
     <!-- INICIO -->
     <div class="container my-4 p-4 hero text-center" id="inicio">
       <img
-        src="/img/foto.jpeg"
+        src="/img/perfil/foto.jpeg"
         alt="Foto personal"
         class="img-fluid rounded-circle mt-5 py-5"
         width="280"
       />
+
       <h1>Hola, soy Lucas Báez</h1>
       <h2>Estudiante de Ingeniería Informática</h2>
 
@@ -180,84 +183,101 @@
 
     <!-- PROYECTOS -->
     <!-- PROYECTOS -->
-    <section id="proyectos" class="container mt-5 text-center">
-      <div class="card-proyectos p-4 text-center mb-4 mx-auto">
+    <section id="proyectos" class="container mt-5">
+      <div class="card-proyectos text-center mb-4 mx-auto">
         <i class="bi bi-reception-4"></i>
         <h2>Proyectos</h2>
       </div>
 
-      <!-- Row principal: tarjetas -->
-      <div class="row text-center g-4 p-3">
-        <!-- Tarjeta 1 -->
+      <div class="row g-4">
+        <!-- PROYECTO 1 -->
         <div class="col-md-6">
-          <div class="card-p1 h-100">
-            <!-- Row interno: imágenes de Creditech -->
-            <div class="row g-3 mb-4">
-              <div class="col-6">
-                <img
-                  src="img/proyectos/login_creditech.jpeg"
-                  alt="Login Creditech"
-                  class="project-img"
-                />
-              </div>
-
-              <div class="col-6">
-                <img
-                  src="img/proyectos/creditech1.jpeg"
-                  alt="Dashboard Creditech"
-                  class="project-img"
-                />
-              </div>
+          <div class="project-card h-100">
+            <div class="project-img-container">
+              <img
+                src="img/proyectos/dashboard_creditech.jpeg"
+                class="project-img"
+                alt="Creditech"
+              />
             </div>
 
-            <h3>CREDITECH</h3>
+            <div class="project-content">
+              <div class="project-header">
+                <div class="project-icon">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <h3>CREDITECH</h3>
+              </div>
 
-            <p>
-              Interfaz de un sistema de análisis crediticio, diseñado para
-              ayudar a entidades financieras con la gestión de solicitudes de
-              crédito mediante análisis predictivo.
-            </p>
-            <div
-              class="d-flex justify-content-center align-items-center gap-4 mt-3"
-            >
-              <i class="devicon-html5-plain colored"></i>
-              <i class="devicon-css3-plain colored"></i>
-              <i class="devicon-bootstrap-plain colored"></i>
-              <a href="TU_LINK_GITHUB" target="_blank" class="btn btn-dark">
-                <i class="bi bi-github"></i> Ver código
-              </a>
+              <p class="project-description">
+                Interfaz de un sistema de análisis crediticio diseñado para
+                ayudar a entidades financieras con la gestión de solicitudes de
+                crédito.
+              </p>
+
+              <div class="project-tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="#" class="btn-code">
+                  <i class="bi bi-github"></i> Ver código
+                </a>
+
+                <a href="#" class="btn-demo">
+                  <i class="bi bi-box-arrow-up-right"></i> Demo
+                </a>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Tarjeta 2 -->
+        <!-- PROYECTO 2 -->
         <div class="col-md-6">
-          <div class="card-p2 h-100">
-            <img
-              src="./img/proyectos/calculadora.png"
-              alt="Calculadora"
-              class="project-img mb-4"
-            />
+          <div class="project-card h-100">
+            <div class="project-img-container">
+              <img
+                src="img/proyectos/calculadora.png"
+                class="project-img"
+                alt="Calculadora"
+              />
+            </div>
 
-            <h3>CALCULADORA</h3>
+            <div class="project-content">
+              <div class="project-header">
+                <div class="project-icon">
+                  <i class="bi bi-calculator"></i>
+                </div>
+                <h3>CALCULADORA</h3>
+              </div>
 
-            <p>
-              Calculadora diseñada para realizar operaciones matemáticas
-              básicas.
-            </p>
-            <div class="d-flex justify-content-center gap-3 my-3">
-              <i class="devicon-html5-plain colored"></i>
-              <i class="devicon-css3-plain colored"></i>
-              <i class="devicon-javascript-plain colored"></i>
-              <i class="devicon-bootstrap-plain colored"></i>
-              <a href="TU_LINK_GITHUB" target="_blank" class="btn btn-dark">
-                <i class="bi bi-github"></i> Ver código
-              </a>
+              <p class="project-description">
+                Calculadora web interactiva diseñada para realizar operaciones
+                matemáticas básicas utilizando JavaScript.
+              </p>
+
+              <div class="project-tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="#" class="btn-code">
+                  <i class="bi bi-github"></i> Ver código
+                </a>
+
+                <a href="#" class="btn-demo">
+                  <i class="bi bi-box-arrow-up-right"></i> Demo
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </div>
-      <p>Proximamente otros...</p>
     </section>
 
     <section id="contacto" class="container mt-5">
@@ -265,29 +285,29 @@
         <i class="bi bi-envelope"></i>
         <h2>Contacto</h2>
 
-        <form class="contact-form mt-4">
-          <div class="mb-3">
-            <input type="text" class="form-control" placeholder="Tu Nombre" />
-          </div>
+        <form id="contact-form">
+          <input
+            type="text"
+            id="nombre"
+            placeholder="Nombre"
+            class="form-control mb-3"
+          />
+          <input
+            type="email"
+            id="email"
+            placeholder="Correo"
+            class="form-control mb-3"
+          />
+          <textarea
+            id="mensaje"
+            placeholder="Mensaje"
+            class="form-control mb-3"
+          ></textarea>
 
-          <div class="mb-3">
-            <input
-              type="email"
-              class="form-control"
-              placeholder="Tu Correo electrónico"
-            />
-          </div>
-
-          <div class="mb-3">
-            <textarea
-              class="form-control"
-              rows="4"
-              placeholder="Tu Mensaje"
-            ></textarea>
-          </div>
-
-          <button class="btn btn-primary px-4">Enviar mensaje</button>
+          <button type="submit" class="btn btn-primary">Enviar</button>
         </form>
+
+        <p id="status"></p>
       </div>
     </section>
 
