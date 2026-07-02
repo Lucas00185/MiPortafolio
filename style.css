@@ -33,6 +33,7 @@ body.light-mode {
   --project-desc: #374151;
   --tech-bg: rgba(59,130,246,0.08);
 }
+
 body.light-mode .btn-outline-light {
   color: #111827;
   border-color: #111827;
@@ -43,12 +44,12 @@ html {
 }
 
 .navbar {
- background: var(--bg-navbar);
+  background: var(--bg-navbar);
 }
 
 .navbar-brand,
 .nav-link {
- color: var(--nav-text);
+  color: var(--nav-text);
 }
 .navbar-brand{
   text-decoration: none;
@@ -115,8 +116,6 @@ transition: 0.3s ease;
   border-radius: 15px;
   background: white;
 }
-
-
 
 .project-content {
   padding: 25px;
@@ -212,6 +211,7 @@ transition: 0.3s ease;
   justify-content: center;
   gap: 20px;
 }
+
 .skill-icon {
     font-size: 3rem;
 }
