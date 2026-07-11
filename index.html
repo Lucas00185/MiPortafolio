@@ -26,7 +26,7 @@
   </head>
   <body>
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg fixed-top">
+    <nav class="navbar navbar-expand-lg fixed-top" id="menu">
       <div class="container-fluid" id="portafolio">
         <a class="navbar-brand" href="#">LB {}</a>
         <button
@@ -58,8 +58,12 @@
               <a class="nav-link" href="#contacto">Contacto</a>
             </li>
             <li class="nav-item">
-              <button id="theme-toggle" class="btn btn-outline-light ms-3">
-                <i class="bi bi-moon-fill"></i>
+              <button
+    id="theme-toggle"
+    class="btn btn-outline-light ms-3"
+    onclick="cambiarTema()">
+    <i class="bi bi-sun-fill"></i>
+</button>
               </button>
             </li>
           </ul>
@@ -80,13 +84,13 @@
       <h2>Estudiante de Ingeniería Informática</h2>
 
       <p class="subtitle justify-content-center">
-        Apasionado por el desarrollo de software, bases de datos y soluciones
+        Enfocado en el desarrollo de software, bases de datos y soluciones
         tecnológicas.
       </p>
 
       <div class="mt-3 text-center">
         <a
-          href="docs/Lucas_Baez_CV2026.pdf"
+          href="doc/Lucas_Baez_CV2026.pdf"
           download="Lucas_Baez_CV2026.pdf"
           class="btn btn-light"
         >
@@ -125,11 +129,11 @@
 
         <p>
           Soy estudiante de Ingeniería Informática en la Universidad del Norte
-          (Paraguay), apasionado por la tecnología y el desarrollo de software.
+          (Paraguay), actualmente cursando el tercer año de la carrera.
         </p>
 
         <p>
-          Actualmente me encuentro fortaleciendo mis habilidades en desarrollo
+          Me encuentro fortaleciendo mis habilidades en desarrollo
           web con HTML, CSS, JavaScript y Bootstrap, construyendo proyectos que
           me permitan aplicar conocimientos tanto de frontend como de lógica de
           programación.

@@ -205,6 +205,7 @@ transition: 0.3s ease;
 .project-tech i {
   font-size: 2rem;
 }
+
 .skills-grid {
   display: flex;
   flex-wrap: wrap;
@@ -214,8 +215,17 @@ transition: 0.3s ease;
 
 .skill-icon {
     font-size: 3rem;
+    
+}
+.skill-box{
+
+    transition:.3s;
 }
 
+.skill-box:hover{
+
+    transform:scale(1.15);
+}
 .form-control{
   max-width: 700px;
   margin: auto;
